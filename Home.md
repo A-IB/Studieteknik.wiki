@@ -1,4 +1,4 @@
-### Studieteknik
+# Studieteknik
 
 ### [Se målpind](https://github.com/A-IB/Studieteknik/wiki/Studieteknik)
 
