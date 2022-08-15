@@ -2,7 +2,7 @@
 
 ### [Se målpind](https://github.com/A-IB/Studieteknik/wiki/Studieteknik)
 
-### [Tutorial](https://www.markdowntutorial.com/)
+### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * ### [Italics and Bold](https://github.com/A-IB/Studieteknik/wiki/Italics-and-Bold)
 
@@ -17,3 +17,5 @@
 * ### [Lists](https://github.com/A-IB/Studieteknik/wiki/Lists)
 
 * ### [Paragraphs](https://github.com/A-IB/Studieteknik/wiki/Paragraphs)
+
+### Ny Kanban board (https://github.com/users/A-IB/projects/1)
