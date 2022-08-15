@@ -1,4 +1,4 @@
-### [Se målpind](github.com/A-IB/Studieteknik/wiki/_new)
+### [Se målpind](https://github.com/A-IB/Studieteknik/wiki/Studieteknik)
 
 ### [Tutorial](https://www.markdowntutorial.com/)
 
