@@ -18,4 +18,4 @@
 
 * ### [Paragraphs](https://github.com/A-IB/Studieteknik/wiki/Paragraphs)
 
-### [Ny Kanban board] (https://github.com/users/A-IB/projects/1)
+### [Ny Kanban board](https://github.com/users/A-IB/projects/1)
