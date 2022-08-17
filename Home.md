@@ -19,3 +19,11 @@
 * ### [Paragraphs](https://github.com/A-IB/Studieteknik/wiki/Paragraphs)
 
 ### [Ny Kanban board](https://github.com/users/A-IB/projects/1)
+
+### Softwareudviklingsmodeller:
+
+* ### Den første udviklings scenario passer bedst til udvikling mod vandfalsmodellen
+
+* ### Den anden udviklings scenario passer til Agile
+
+* ### Den tredje udviklings scenario passer til Agile
