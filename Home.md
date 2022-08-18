@@ -30,3 +30,7 @@
 
 # Design
 
+![Use case updated 2](https://user-images.githubusercontent.com/73274486/185355648-ebf7b1fd-b681-46da-ba98-a70a886558f6.png)
+
+![Use case beskrivelser updated](https://user-images.githubusercontent.com/73274486/185355747-f59d8c10-bae8-4e83-b521-18c0a71c07e2.png)
+
