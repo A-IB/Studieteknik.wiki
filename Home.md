@@ -27,3 +27,6 @@
 * ### Den anden udviklings scenario passer til vandfaldsmodellen fordi den stor gaming firma forventer at deres nye spil bliver rigtigt populære, det kan nok betyde at de ikke ved om spillet er god nok som deres forventning
 
 * ### Den tredje udviklings scenario passer til Agile
+
+# Design
+
